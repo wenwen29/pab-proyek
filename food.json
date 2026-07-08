@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Apel",
+    "category": "Buah",
+    "calorie": "95 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Pisang",
+    "category": "Buah",
+    "calorie": "105 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Jeruk",
+    "category": "Buah",
+    "calorie": "62 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Pepaya",
+    "category": "Buah",
+    "calorie": "43 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Mangga",
+    "category": "Buah",
+    "calorie": "99 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Semangka",
+    "category": "Buah",
+    "calorie": "30 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Melon",
+    "category": "Buah",
+    "calorie": "36 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Kiwi",
+    "category": "Buah",
+    "calorie": "61 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Anggur",
+    "category": "Buah",
+    "calorie": "69 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Alpukat",
+    "category": "Buah",
+    "calorie": "160 kcal",
+    "icon": "apple",
+    "favorite": false
+  },
+  {
+    "name": "Brokoli",
+    "category": "Sayuran",
+    "calorie": "34 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Bayam",
+    "category": "Sayuran",
+    "calorie": "23 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Wortel",
+    "category": "Sayuran",
+    "calorie": "41 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Kubis",
+    "category": "Sayuran",
+    "calorie": "25 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Sawi",
+    "category": "Sayuran",
+    "calorie": "27 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Selada",
+    "category": "Sayuran",
+    "calorie": "15 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Timun",
+    "category": "Sayuran",
+    "calorie": "16 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Tomat",
+    "category": "Sayuran",
+    "calorie": "18 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Buncis",
+    "category": "Sayuran",
+    "calorie": "31 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Kangkung",
+    "category": "Sayuran",
+    "calorie": "19 kcal",
+    "icon": "eco",
+    "favorite": false
+  },
+  {
+    "name": "Dada Ayam",
+    "category": "Protein",
+    "calorie": "165 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Telur",
+    "category": "Protein",
+    "calorie": "155 kcal",
+    "icon": "egg",
+    "favorite": false
+  },
+  {
+    "name": "Ikan Salmon",
+    "category": "Protein",
+    "calorie": "208 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Tuna",
+    "category": "Protein",
+    "calorie": "132 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Tempe",
+    "category": "Protein",
+    "calorie": "193 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Tahu",
+    "category": "Protein",
+    "calorie": "76 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Udang",
+    "category": "Protein",
+    "calorie": "99 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Edamame",
+    "category": "Protein",
+    "calorie": "121 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Yogurt",
+    "category": "Protein",
+    "calorie": "59 kcal",
+    "icon": "set_meal",
+    "favorite": false
+  },
+  {
+    "name": "Susu Rendah Lemak",
+    "category": "Protein",
+    "calorie": "42 kcal",
+    "icon": "local_drink",
+    "favorite": false
+  },
+  {
+    "name": "Oatmeal",
+    "category": "Karbohidrat",
+    "calorie": "68 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Beras Merah",
+    "category": "Karbohidrat",
+    "calorie": "111 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Kentang",
+    "category": "Karbohidrat",
+    "calorie": "77 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Ubi",
+    "category": "Karbohidrat",
+    "calorie": "86 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Jagung",
+    "category": "Karbohidrat",
+    "calorie": "96 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Quinoa",
+    "category": "Karbohidrat",
+    "calorie": "120 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Roti Gandum",
+    "category": "Karbohidrat",
+    "calorie": "247 kcal",
+    "icon": "breakfast_dining",
+    "favorite": false
+  },
+  {
+    "name": "Pasta Gandum",
+    "category": "Karbohidrat",
+    "calorie": "131 kcal",
+    "icon": "ramen_dining",
+    "favorite": false
+  },
+  {
+    "name": "Singkong",
+    "category": "Karbohidrat",
+    "calorie": "160 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Talas",
+    "category": "Karbohidrat",
+    "calorie": "112 kcal",
+    "icon": "rice_bowl",
+    "favorite": false
+  },
+  {
+    "name": "Air Putih",
+    "category": "Minuman",
+    "calorie": "0 kcal",
+    "icon": "local_drink",
+    "favorite": false
+  },
+  {
+    "name": "Teh Hijau",
+    "category": "Minuman",
+    "calorie": "2 kcal",
+    "icon": "local_cafe",
+    "favorite": false
+  },
+  {
+    "name": "Jus Jeruk",
+    "category": "Minuman",
+    "calorie": "45 kcal",
+    "icon": "local_drink",
+    "favorite": false
+  },
+  {
+    "name": "Smoothie Buah",
+    "category": "Minuman",
+    "calorie": "120 kcal",
+    "icon": "local_drink",
+    "favorite": false
+  },
+  {
+    "name": "Air Kelapa",
+    "category": "Minuman",
+    "calorie": "19 kcal",
+    "icon": "local_drink",
+    "favorite": false
+  },
+  {
+    "name": "Almond",
+    "category": "Snack Sehat",
+    "calorie": "579 kcal",
+    "icon": "spa",
+    "favorite": false
+  },
+  {
+    "name": "Kenari",
+    "category": "Snack Sehat",
+    "calorie": "654 kcal",
+    "icon": "spa",
+    "favorite": false
+  },
+  {
+    "name": "Chia Seed",
+    "category": "Snack Sehat",
+    "calorie": "486 kcal",
+    "icon": "spa",
+    "favorite": false
+  },
+  {
+    "name": "Flaxseed",
+    "category": "Snack Sehat",
+    "calorie": "534 kcal",
+    "icon": "spa",
+    "favorite": false
+  },
+  {
+    "name": "Madu",
+    "category": "Lainnya",
+    "calorie": "304 kcal",
+    "icon": "food_bank",
+    "favorite": false
+  }
+]
